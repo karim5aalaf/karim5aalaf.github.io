@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karim Khalaf · Full-stack developer</title>
+  <meta name="description" content="Karim Khalaf, full-stack developer. I build online stores, AI assistants for WhatsApp and mobile apps, in English and Arabic. See live demos of my work.">
+  <meta name="author" content="Karim Khalaf">
+  <link rel="canonical" href="https://karim5aalaf.github.io/">
+  <meta name="theme-color" content="#0f1720">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://karim5aalaf.github.io/">
+  <meta property="og:title" content="Karim Khalaf · Full-stack developer">
+  <meta property="og:description" content="Online stores, AI assistants for WhatsApp and mobile apps, in English and Arabic. Live demos inside.">
+  <meta property="og:image" content="https://karim5aalaf.github.io/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Language before first paint: saved choice, else the browser's language -->
+  <script>
+    (function () {
+      var l = null;
+      try { l = localStorage.getItem("lang"); } catch (e) {}
+      if (l !== "ar" && l !== "en") l = (navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en";
+      document.documentElement.lang = l;
+      document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Karim Khalaf",
+    "jobTitle": "Full-stack developer",
+    "url": "https://karim5aalaf.github.io/",
+    "sameAs": ["https://github.com/karim5aalaf"],
+    "knowsLanguage": ["en", "ar"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#work"><span class="t-en">Skip to my work</span><span class="t-ar">انتقل إلى أعمالي</span></a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top" aria-label="Karim Khalaf">
+        <span class="mono" aria-hidden="true">K</span>
+        <span class="t-en">Karim Khalaf</span><span class="t-ar">كريم خلف</span>
+      </a>
+      <nav class="links" aria-label="Sections">
+        <a href="#work"><span class="t-en">Work</span><span class="t-ar">أعمالي</span></a>
+        <a href="#services"><span class="t-en">Services</span><span class="t-ar">الخدمات</span></a>
+        <a href="#how"><span class="t-en">How I work</span><span class="t-ar">طريقتي</span></a>
+        <a href="#contact"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a>
+      </nav>
+      <button class="lang" type="button" id="langBtn" aria-label="Switch language">
+        <span class="t-en" lang="ar">العربية</span><span class="t-ar" lang="en">English</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>
+            <span class="t-en">Available for freelance projects</span><span class="t-ar">متاح لمشاريع العمل الحر</span>
+          </p>
+          <h1>
+            <span class="t-en">I build online stores, AI assistants and mobile apps, <em>in English and Arabic.</em></span>
+            <span class="t-ar">أبني متاجر إلكترونية ومساعدين بالذكاء الاصطناعي وتطبيقات موبايل، <em>بالعربية والإنجليزية.</em></span>
+          </h1>
+          <p class="lead">
+            <span class="t-en">I'm Karim, a full-stack developer. I take a product from the database to the screen your customers use, and deliver it tested and running live.</span>
+            <span class="t-ar">أنا كريم، مطوّر Full-stack. أبني المنتج كاملًا من قاعدة البيانات حتى الشاشة التي يستخدمها عملاؤك، وأسلّمه مُختبرًا ويعمل على الإنترنت.</span>
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="#work"><span class="t-en">See my work</span><span class="t-ar">شاهد أعمالي</span></a>
+            <a class="btn ghost" href="#contact"><span class="t-en">Start a project</span><span class="t-ar">ابدأ مشروعك</span></a>
+          </div>
+        </div>
+        <ul class="stats" aria-label="At a glance">
+          <li><b>3</b><span class="t-en">complete products</span><span class="t-ar">منتجات مكتملة</span></li>
+          <li><b>2</b><span class="t-en">live demos you can try</span><span class="t-ar">نسخ تجريبية تعمل الآن</span></li>
+          <li><b><bdi dir="ltr">240+</bdi></b><span class="t-en">automated tests</span><span class="t-ar">اختبار آلي</span></li>
+          <li><b><bdi dir="ltr">EN · ع</bdi></b><span class="t-en">every screen in both languages</span><span class="t-ar">كل شاشة باللغتين</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Work ============ -->
+    <section id="work" class="section">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker"><span class="t-en">Selected work</span><span class="t-ar">أعمال مختارة</span></p>
+          <h2><span class="t-en">Real products, not tutorials</span><span class="t-ar">منتجات حقيقية، لا تمارين</span></h2>
+          <p class="sec-sub"><span class="t-en">Each one is complete: it works end to end, it's tested, and you can open it.</span><span class="t-ar">كل مشروع مكتمل: يعمل من البداية للنهاية، مُختبر، ويمكنك فتحه وتجربته.</span></p>
+        </header>
+
+        <!-- Wasla -->
+        <article class="project p-wasla">
+          <div class="p-media">
+            <img class="shot" src="assets/img/wasla-inbox.webp" width="1400" height="875" loading="lazy" alt="Wasla dashboard: the live inbox with an AI conversation">
+            <img class="phone" src="assets/img/wasla-phone-ar.webp" width="520" height="1125" loading="lazy" alt="Wasla chat in Arabic on a phone">
+          </div>
+          <div class="p-body">
+            <p class="p-tag"><span class="t-en">AI · WhatsApp · SaaS</span><span class="t-ar">ذكاء اصطناعي · واتساب · منصة</span></p>
+            <h3>Wasla <span class="ar-name" lang="ar">وصلة</span></h3>
+            <p class="p-sum">
+              <span class="t-en">An AI sales assistant that answers a shop's customers on WhatsApp, day and night, in Arabic and English.</span>
+              <span class="t-ar">مساعد مبيعات بالذكاء الاصطناعي يرد على عملاء المتجر في واتساب ليلًا ونهارًا، بالعربية والإنجليزية.</span>
+            </p>
+            <ul class="p-points">
+              <li><span class="t-en">Recommends real products, sends photos and takes complete orders</span><span class="t-ar">يقترح منتجات حقيقية ويرسل صورها ويستلم الطلب كاملًا</span></li>
+              <li><span class="t-en">Understands voice notes in any Arabic dialect</span><span class="t-ar">يفهم الرسائل الصوتية بأي لهجة عربية</span></li>
+              <li><span class="t-en">Hands tricky chats to the team, with instant alerts</span><span class="t-ar">يحوّل المحادثات الصعبة للفريق مع تنبيه فوري</span></li>
+              <li><span class="t-en">Full dashboard: inbox, orders, products, customers</span><span class="t-ar">لوحة تحكم كاملة: المحادثات والطلبات والمنتجات والعملاء</span></li>
+            </ul>
+            <p class="chips"><span>Next.js</span><span>TypeScript</span><span>Claude · OpenAI · Gemini</span><span>WhatsApp Cloud API</span><span>SQLite</span></p>
+            <div class="p-links">
+              <a class="btn primary sm" href="https://wasla-wheat.vercel.app" target="_blank" rel="noopener"><span class="t-en">Try the live demo</span><span class="t-ar">جرّب النسخة التجريبية</span> <span aria-hidden="true" class="arr">↗</span></a>
+              <a class="btn ghost sm" href="https://github.com/karim5aalaf/wasla" target="_blank" rel="noopener"><span class="t-en">Details &amp; code</span><span class="t-ar">التفاصيل والكود</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sovéra -->
+        <article class="project p-sovera flip">
+          <div class="p-media">
+            <img class="shot" src="assets/img/sovera-home.webp" width="1400" height="875" loading="lazy" alt="Sovéra store home page">
+            <img class="phone" src="assets/img/sovera-phone-ar.webp" width="520" height="1125" loading="lazy" alt="Sovéra product page in Arabic on a phone">
+          </div>
+          <div class="p-body">
+            <p class="p-tag"><span class="t-en">E-commerce · Fashion</span><span class="t-ar">تجارة إلكترونية · أزياء</span></p>
+            <h3>Sovéra</h3>
+            <p class="p-sum">
+              <span class="t-en">A bilingual online store with its own admin panel for a women's fashion brand, with no monthly platform fee.</span>
+              <span class="t-ar">متجر إلكتروني ثنائي اللغة بلوحة إدارة خاصة لعلامة أزياء نسائية، بدون رسوم شهرية لأي منصة.</span>
+            </p>
+            <ul class="p-points">
+              <li><span class="t-en">Cash on delivery across Egypt, with delivery fees by governorate</span><span class="t-ar">الدفع عند الاستلام في كل مصر، برسوم توصيل حسب المحافظة</span></li>
+              <li><span class="t-en">Wishlist, gift wrapping and "complete the look" outfits</span><span class="t-ar">قائمة الأمنيات، تغليف الهدايا، وإطلالات كاملة بضغطة</span></li>
+              <li><span class="t-en">"Notify me" when a sold-out size is back</span><span class="t-ar">"أبلغني" عند عودة مقاس نفد</span></li>
+              <li><span class="t-en">New orders arrive instantly on Telegram</span><span class="t-ar">الطلبات الجديدة تصل فورًا على تيليجرام</span></li>
+            </ul>
+            <p class="chips"><span>JavaScript</span><span>Cloudflare Pages</span><span>Cloudflare D1</span><span>HTML · CSS</span></p>
+            <div class="p-links">
+              <a class="btn primary sm" href="https://sovera-42i.pages.dev" target="_blank" rel="noopener"><span class="t-en">Visit the live store</span><span class="t-ar">زُر المتجر</span> <span aria-hidden="true" class="arr">↗</span></a>
+              <a class="btn ghost sm" href="https://github.com/karim5aalaf/sovera" target="_blank" rel="noopener"><span class="t-en">Details &amp; code</span><span class="t-ar">التفاصيل والكود</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Splitt -->
+        <article class="project p-splitt">
+          <div class="p-media phones">
+            <img class="phone" src="assets/img/splitt-welcome.webp" width="520" height="1125" loading="lazy" alt="Splitt welcome screen">
+            <img class="phone" src="assets/img/splitt-trips-ar.webp" width="520" height="1125" loading="lazy" alt="Splitt trips screen in Arabic">
+            <img class="phone" src="assets/img/splitt-wallet.webp" width="520" height="1125" loading="lazy" alt="Splitt wallet screen">
+          </div>
+          <div class="p-body">
+            <p class="p-tag"><span class="t-en">Mobile app · iOS · Android</span><span class="t-ar">تطبيق موبايل · iOS · أندرويد</span></p>
+            <h3>Splitt <span class="ar-name" lang="ar">سبليت</span></h3>
+            <p class="p-sum">
+              <span class="t-en">A ride-sharing app where two passengers going the same way share one car and split the fare 50/50.</span>
+              <span class="t-ar">تطبيق مشاركة رحلات: راكبان في نفس الاتجاه يتشاركان سيارة واحدة ويقسمان الأجرة مناصفة.</span>
+            </p>
+            <ul class="p-points">
+              <li><span class="t-en">One app for passengers, drivers and admins</span><span class="t-ar">تطبيق واحد للركاب والسائقين والإدارة</span></li>
+              <li><span class="t-en">Smart matching, meeting points and women-only rides</span><span class="t-ar">مطابقة ذكية، نقاط تجمع، ورحلات للسيدات فقط</span></li>
+              <li><span class="t-en">In-app wallet, ID verification, ratings and SOS</span><span class="t-ar">محفظة داخل التطبيق، توثيق الهوية، تقييمات وزر استغاثة</span></li>
+              <li><span class="t-en">190 automated tests on the server</span><span class="t-ar">190 اختبارًا آليًا على الخادم</span></li>
+            </ul>
+            <p class="chips"><span>React Native · Expo</span><span>TypeScript</span><span>Node.js</span><span>Express</span><span>SQLite</span></p>
+            <div class="p-links">
+              <a class="btn primary sm" href="https://github.com/karim5aalaf/splitt" target="_blank" rel="noopener"><span class="t-en">Screens, details &amp; code</span><span class="t-ar">الشاشات والتفاصيل والكود</span> <span aria-hidden="true" class="arr">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ Services ============ -->
+    <section id="services" class="section alt">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker"><span class="t-en">Services</span><span class="t-ar">الخدمات</span></p>
+          <h2><span class="t-en">What I can build for you</span><span class="t-ar">ما يمكنني بناؤه لك</span></h2>
+        </header>
+        <div class="grid">
+          <div class="card">
+            <span class="ico" aria-hidden="true">🛍️</span>
+            <h3><span class="t-en">Online stores</span><span class="t-ar">متاجر إلكترونية</span></h3>
+            <p><span class="t-en">Your own store with an easy admin panel, cash on delivery and your delivery rules. No monthly platform fees.</span><span class="t-ar">متجرك الخاص بلوحة إدارة سهلة، والدفع عند الاستلام، وقواعد التوصيل الخاصة بك. بدون رسوم شهرية.</span></p>
+          </div>
+          <div class="card">
+            <span class="ico" aria-hidden="true">🤖</span>
+            <h3><span class="t-en">AI chatbots &amp; WhatsApp assistants</span><span class="t-ar">شات بوت ومساعدين على واتساب</span></h3>
+            <p><span class="t-en">An assistant that knows your products and policies, answers customers 24/7 and takes orders.</span><span class="t-ar">مساعد يعرف منتجاتك وسياساتك، يرد على العملاء طوال اليوم ويستلم الطلبات.</span></p>
+          </div>
+          <div class="card">
+            <span class="ico" aria-hidden="true">📱</span>
+            <h3><span class="t-en">Mobile apps</span><span class="t-ar">تطبيقات موبايل</span></h3>
+            <p><span class="t-en">One codebase for iOS, Android and the web, so you launch faster and pay for one team.</span><span class="t-ar">كود واحد يعمل على iOS وأندرويد والويب، لتطلق أسرع وبتكلفة أقل.</span></p>
+          </div>
+          <div class="card">
+            <span class="ico" aria-hidden="true">📊</span>
+            <h3><span class="t-en">Dashboards &amp; booking systems</span><span class="t-ar">لوحات تحكم وأنظمة حجز</span></h3>
+            <p><span class="t-en">Orders, customers, bookings and reports in one place, built around how your business works.</span><span class="t-ar">الطلبات والعملاء والحجوزات والتقارير في مكان واحد، مصممة حسب طريقة عملك.</span></p>
+          </div>
+          <div class="card">
+            <span class="ico" aria-hidden="true">🌍</span>
+            <h3><span class="t-en">Arabic + English, done properly</span><span class="t-ar">عربي وإنجليزي بشكل احترافي</span></h3>
+            <p><span class="t-en">Right-to-left layouts, Arabic dates and numbers, and wording that sounds natural in both languages.</span><span class="t-ar">تصميم من اليمين لليسار، تواريخ وأرقام عربية، وصياغة طبيعية باللغتين.</span></p>
+          </div>
+          <div class="card">
+            <span class="ico" aria-hidden="true">🚀</span>
+            <h3><span class="t-en">Launch &amp; hosting</span><span class="t-ar">الإطلاق والاستضافة</span></h3>
+            <p><span class="t-en">I put your project online, often on free or low-cost hosting, and hand it over with a clear guide.</span><span class="t-ar">أطلق مشروعك على الإنترنت، غالبًا باستضافة مجانية أو منخفضة التكلفة، وأسلّمه مع دليل واضح.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ How I work ============ -->
+    <section id="how" class="section">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker"><span class="t-en">How I work</span><span class="t-ar">طريقتي في العمل</span></p>
+          <h2><span class="t-en">What you can expect</span><span class="t-ar">ما الذي يمكنك توقّعه</span></h2>
+        </header>
+        <ol class="steps">
+          <li>
+            <h3><span class="t-en">Finished, not half-done</span><span class="t-ar">مكتمل، لا نصف عمل</span></h3>
+            <p><span class="t-en">Every project ships working end to end, with a live demo or a clear guide to run it.</span><span class="t-ar">كل مشروع يُسلَّم يعمل بالكامل، مع نسخة تجريبية أو دليل واضح لتشغيله.</span></p>
+          </li>
+          <li>
+            <h3><span class="t-en">Tested</span><span class="t-ar">مُختبَر</span></h3>
+            <p><span class="t-en">Automated tests check the important logic, so new changes don't quietly break old features.</span><span class="t-ar">اختبارات آلية تتحقق من المنطق المهم، حتى لا تكسر التعديلات الجديدة ما يعمل بالفعل.</span></p>
+          </li>
+          <li>
+            <h3><span class="t-en">Secure by default</span><span class="t-ar">آمن من البداية</span></h3>
+            <p><span class="t-en">Prices and permissions are checked on the server, keys are encrypted, and sign-in is protected.</span><span class="t-ar">الأسعار والصلاحيات تُفحص على الخادم، والمفاتيح مشفّرة، وتسجيل الدخول محمي.</span></p>
+          </li>
+          <li>
+            <h3><span class="t-en">Built for real users</span><span class="t-ar">مصمم لمستخدمين حقيقيين</span></h3>
+            <p><span class="t-en">Fast on phones, clear in both languages, with friendly messages instead of crashes.</span><span class="t-ar">سريع على الموبايل، واضح باللغتين، ورسائل ودودة بدل الأعطال.</span></p>
+          </li>
+        </ol>
+
+        <div class="skills">
+          <h3><span class="t-en">Tools I use</span><span class="t-ar">الأدوات التي أستخدمها</span></h3>
+          <p class="chips"><span>TypeScript</span><span>JavaScript</span><span>React</span><span>Next.js</span><span>React Native · Expo</span><span>Node.js</span><span>Express</span><span>Tailwind CSS</span><span>SQLite</span><span>Cloudflare</span><span>Vercel</span><span>Claude · OpenAI · Gemini APIs</span><span>WhatsApp Cloud API</span><span>Git</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section id="contact" class="section contact">
+      <div class="wrap contact-in">
+        <h2><span class="t-en">Have a project in mind?</span><span class="t-ar">لديك فكرة مشروع؟</span></h2>
+        <p class="lead"><span class="t-en">Tell me what you need. I'll reply with how I'd build it, how long it takes and what it costs.</span><span class="t-ar">أخبرني بما تحتاجه، وسأرد عليك بطريقة التنفيذ والمدة والتكلفة.</span></p>
+        <div class="cta center">
+          <!-- CONTACT LINKS: LinkedIn, email and freelance profiles go here when ready -->
+          <a class="btn light" href="https://github.com/karim5aalaf" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            <span>GitHub · karim5aalaf</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span>© <span id="year">2026</span> Karim Khalaf</span>
+      <a href="#top"><span class="t-en">Back to top ↑</span><span class="t-ar">العودة للأعلى ↑</span></a>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

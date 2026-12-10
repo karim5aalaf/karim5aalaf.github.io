@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://karim5aalaf.github.io/sitemap.xml
